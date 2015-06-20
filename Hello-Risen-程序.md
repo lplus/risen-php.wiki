@@ -2,26 +2,26 @@
 注意这个程序虽然叫Hello Risen，但确不是最简单的Risen程序程序，本程序演示了如何使用入口文件，如何使用Trace，如何使用Layout，以及如何在模板如何引用数据，如果您想测试最简单的程序，可以使用本页最下面的代码
 
 目录结构说明
-.
-├── example/                            应用程序目录，应与应用名字相对应
-│   ├── dbi                             数据库接口程序，目录，例中未使用
-│   ├── form                            表单目录，本例中未使用
-│   ├── module                          事务逻辑程序目录，本例中未使用
-│   ├── handler                         请求处理器（RequestHandler）目录，即小型控制器目录
-│   │   ├── HelloHandler.php            与 /Hello.html 对应的请求处理器
-│   │   └── Layout.php                  布局请求处理器，非必须，只是为了演示如何使用Layout
-│   ├── template                        模板目录
-│   │   ├── HelloHandler.phtml          与HelloHandler对应的模板文件
-│   │   └── Layout.phtml                布局模板文件,非必须，同Layout.php
-│   └── wwwroot                         web 目录，这个目录位置任意，名字任意，但尽量不要把程序文件放在此目录下
-│       ├── .htaccess                   定义Apache URL重写文件，后面会有Nginx 配置说明
-│       └── index.php                   应用程序入口文件
-└── risen                               risen 框架目录（非src/risen），位置任意，比如可以是 /usr/share/risen，当需要在同一台机器上部署多个应用时很有必要
-    └── ClassLoader.php                 处理类的自动加载程序
+    .
+    ├── example/                            应用程序目录，应与应用名字相对应
+    │   ├── dbi                             数据库接口程序，目录，例中未使用
+    │   ├── form                            表单目录，本例中未使用
+    │   ├── module                          事务逻辑程序目录，本例中未使用
+    │   ├── handler                         请求处理器（RequestHandler）目录，即小型控制器目录
+    │   │   ├── HelloHandler.php            与 /Hello.html 对应的请求处理器
+    │   │   └── Layout.php                  布局请求处理器，非必须，只是为了演示如何使用Layout
+    │   ├── template                        模板目录
+    │   │   ├── HelloHandler.phtml          与HelloHandler对应的模板文件
+    │   │   └── Layout.phtml                布局模板文件,非必须，同Layout.php
+    │   └── wwwroot                         web 目录，这个目录位置任意，名字任意，但尽量不要把程序文件放在此目录下
+    │       ├── .htaccess                   定义Apache URL重写文件，后面会有Nginx 配置说明
+    │       └── index.php                   应用程序入口文件
+    └── risen                               risen 框架目录（非src/risen），位置任意，比如可以是     /usr/share/risen，当需要在同一台机器上部署多个应用时很有必要
+        └── ClassLoader.php                 处理类的自动加载程序
 
 risendoc/wwwroot/.htaccess 文件代码
-    RewriteEngine On
     
+    RewriteEngine On
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteRule (^.+$) index.php
 
