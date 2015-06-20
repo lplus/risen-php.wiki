@@ -19,14 +19,14 @@ Risen 不追求面向对象，也不追求面向过程，追求的是面向项�
 分析：可能是因为对其它实现的模仿，和被一些流行的概念的限制导致的这个结果
 
 Risen 对于SQL 查询 API的设计的目标是更少的代码更好的读性，如:
-
-`<?php
+`
+<?php
 // 查询User 表所有数据
 UserTable::select();
 
 // 典型的外键关联查询, 其中saler 是User的别名，意思是订单的销售员
-OrderTable::fkJoin(UserTable::class, 'saler')->select();`
-
+OrderTable::fkJoin(UserTable::class, 'saler')->select();
+`
 问题四
 做为项目负责人
     1、如何知道代码中是不是有报错被隐藏在HTML里或者因为样式问题而看不见
