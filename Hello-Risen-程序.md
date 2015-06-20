@@ -30,6 +30,7 @@ risendoc/wwwroot/.htaccess 文件代码
 Nginx 下配置比较简单，直接在 location 中加上： try_files $uri /index.php 即可
 
 risendoc/wwwroot/index.php 文件代码
+
     <?php
     namespace risen;
 
@@ -52,6 +53,7 @@ risendoc/wwwroot/index.php 文件代码
     Application::run('risendoc');
 
 risendoc/handler/Layout.php 文件代码
+
     <?php
     namespace risendoc\handler;
 
@@ -76,7 +78,7 @@ risendoc/handler/Layout.php 文件代码
         );
     }
 
-risendoc/template/Layout.phtml 文件内容
+risendoc/template/Layout.phtml 文件代码
 
     <!DOCTYPE html
             PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
@@ -99,7 +101,8 @@ risendoc/template/Layout.phtml 文件内容
     </body>
     </html>
 
-risendoc/handler/HelloHandler.php 文件内容
+risendoc/handler/HelloHandler.php 文件代码
+
     <?php
     namespace risendoc\handler;
 
