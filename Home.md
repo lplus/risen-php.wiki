@@ -25,7 +25,7 @@ Risen 对于SQL 查询 API的设计的目标是更少的代码更好的读性，
     UserTable::select();
 
     // 典型的外键关联查询, 其中saler 是User的别名，意思是订单的销售员
-    OrderTable::fkJoin(UserTable::class, 'saler')->select();
+    OrderTable::fkJoin(UserTable::class, 'salesman')->select();
 
 问题四
 做为项目负责人
